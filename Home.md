@@ -3,7 +3,7 @@
 ***
 
 ## Installation
-*[[Required Dependencies|Dependencies]]
+* [[Required Dependencies|Dependencies]]
 
 ## Configuration
 * Configuring with osctools.conf
