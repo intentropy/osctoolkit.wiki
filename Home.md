@@ -6,7 +6,7 @@
 * [[Required Dependencies|Dependencies]]
 
 ## Configuration
-* Configuring with osctools.conf
+* [[Configuring with osctools.conf|osctools.conf]]
 
 ## Usage
 
