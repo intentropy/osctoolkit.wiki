@@ -14,7 +14,7 @@
 * [[OSC Listen Users Guide | OSC Listen]]
 
 ### OSC Shout
-* Not yet implemented
+* [[OSC SHout Users Guide | OSC Shout]]
 
 ### OSC Presets
 * Not yet implemented
