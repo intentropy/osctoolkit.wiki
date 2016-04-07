@@ -13,9 +13,6 @@ Property names beginning with "verbose" pertain to verbosity settings. A value a
 ### Listen Port Registry
 OSC Listen will allow you to register multiple Listen Ports.  A registered Listen Port will allow OSC Listen to output the Path and Values from any incoming messages to that port.
 
-## OSC Shout
-* Not yet implemented
-
 ## OSC Presets
 * Not yet implemented
 
