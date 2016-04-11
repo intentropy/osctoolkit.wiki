@@ -20,4 +20,4 @@
 * Not yet implemented
 
 ### OSC Whispers
-* Not yet implemented
+* Coming soon! 
