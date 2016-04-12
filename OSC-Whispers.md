@@ -6,7 +6,7 @@ $ ./oscwhispers.py [FILENAME]
 `
 <p>
 ##OSC Whispers file syntax
-The syntax for each line of an OSC Whispers file can be broken down into 3 sections, the Path Prefix, an Truncation Indicator, and the Forwarding Addresses.  
+An OSC Whispers file is an ASCII text file.  The syntax for each line of an OSC Whispers file can be broken down into 3 sections, the Path Prefix, an Truncation Indicator, and the Forwarding Addresses.  
 <p>
 ### Path Prefix
 The Path Prefix is essentially the top level directory of an OSC messages path that has been sent to OSC Whispers.  
