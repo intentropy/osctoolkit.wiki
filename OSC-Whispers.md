@@ -12,10 +12,10 @@ An OSC Whispers file is an ASCII text file.  The syntax for each line of an OSC 
 The Path Prefix is essentially the top level directory of an OSC messages path that has been sent to OSC Whispers.  
 <p>
 `
-**/PREFIX**/foo/bar
+/PREFIX/foo/bar
 `
 <p>
-In the example above, the bold /PREFIX is the Path Prefix.  The Path Prefix of a message sent to OSC Whispers is used to determine where the message is to be forwarded.
+In the example above, the /PREFIX is the Path Prefix.  The Path Prefix of a message sent to OSC Whispers is used to determine where the message is to be forwarded.
 <p>
 ### Truncation Indicator
 A Truncation Indicator is used to determine whether or not OSC Whispers will remove the Path Prefix of a message, before it is sent on to its Forwarding Addresses.  The Truncation Indicator is either a plus symbol (+), or a minus symbol (-).  A plus symbol will not truncate the path prefix before forwarding the message onto the Forwarding Addresses.  
