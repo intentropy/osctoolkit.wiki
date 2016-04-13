@@ -20,7 +20,7 @@ In the example above, the /PREFIX is the Path Prefix.  The Path Prefix of a mess
 ### Truncation Indicator
 A Truncation Indicator is used to determine whether or not OSC Whispers will remove the Path Prefix of a message, before it is sent on to its Forwarding Addresses.  The Truncation Indicator is either a plus symbol (+), or a minus symbol (-).  A plus symbol will not truncate the path prefix before forwarding the message onto the Forwarding Addresses.  
 <p>
-*Sending a message with the path* `/foo/bar` *to OSC Whispers while the loaded file contains the line:
+*Sending a message with the path* `/foo/bar` *to OSC Whispers while the loaded file contains the line:*
 <br>
 `/foo + 127.0.0.1:9000` *will forward* `/foo/bar` *as the OSC path to localhost on port 9000*
 <p>
