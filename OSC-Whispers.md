@@ -6,7 +6,7 @@ $ ./oscwhispers.py [FILENAME]
 `
 <p>
 ##OSC Whispers file syntax
-An OSC Whispers file is an ASCII text file.  The syntax for each line of an OSC Whispers file can be broken down into 3 sections, the Path Prefix, an Truncation Indicator, and the Forwarding Addresses.  
+An OSC Whispers file is an ASCII text file.  The syntax for each line of an OSC Whispers file can be broken down into 3 sections, the Path Prefix, a Truncation Indicator, and the Forwarding Addresses.  
 <p>
 ### Path Prefix
 The Path Prefix is essentially the top level directory of an OSC messages path that has been sent to OSC Whispers.  
@@ -20,13 +20,13 @@ In the example above, the /PREFIX is the Path Prefix.  The Path Prefix of a mess
 ### Truncation Indicator
 A Truncation Indicator is used to determine whether or not OSC Whispers will remove the Path Prefix of a message, before it is sent on to its Forwarding Addresses.  The Truncation Indicator is either a plus symbol (+), or a minus symbol (-).  A plus symbol will not truncate the path prefix before forwarding the message onto the Forwarding Addresses.  
 <p>
-*Sending* `/foo/bar` *to OSC Whispers while the loaded file contains the line:
+*Sending a message with the path* `/foo/bar` *to OSC Whispers while the loaded file contains the line:
 <br>
 `/foo + 127.0.0.1:9000` *will forward* `/foo/bar` *as the OSC path to localhost on port 9000*
 <p>
 A minus symbol will truncate the path prefix before forwarding the message onto the Forwarding Addresses.
 <p>
-*Sending* `/foo/bar` *to OSC Whispers while the loaded file contains the line:*
+*Sending a message with the path* `/foo/bar` *to OSC Whispers while the loaded file contains the line:*
 <br>
 `/foo - 127.0.0.1:9000` *will forward* `/bar` *as the OSC path to localhost on port 9000*
 <p>
