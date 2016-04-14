@@ -22,13 +22,17 @@ A Truncation Indicator is used to determine whether or not OSC Whispers will rem
 <p>
 *Sending a message with the path* `/foo/bar` *to OSC Whispers while the loaded file contains the line:*
 <br>
-`/foo + 127.0.0.1:9000` *will forward* `/foo/bar` *as the OSC path to localhost on port 9000*
+`/foo + 127.0.0.1:9000` 
+<br>
+*will forward* `/foo/bar` *as the OSC path to localhost on port 9000*
 <p>
 A minus symbol will truncate the path prefix before forwarding the message onto the Forwarding Addresses.
 <p>
 *Sending a message with the path* `/foo/bar` *to OSC Whispers while the loaded file contains the line:*
 <br>
-`/foo - 127.0.0.1:9000` *will forward* `/bar` *as the OSC path to localhost on port 9000*
+`/foo - 127.0.0.1:9000` 
+<br>
+*will forward* `/bar` *as the OSC path to localhost on port 9000*
 <p>
 ### Forwarding Addresses
 The Forwarding Addresses indicate the IP and Port of the devices that OSC Whispers will forward an OSC message to.   The IP and Port are separated by a semi-colon.
