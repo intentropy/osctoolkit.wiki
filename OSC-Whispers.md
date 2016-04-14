@@ -18,8 +18,10 @@ The Path Prefix is essentially the top level directory of an OSC messages path t
 In the example above, the /PREFIX is the Path Prefix.  The Path Prefix of a message sent to OSC Whispers is used to determine where the message is to be forwarded.
 <p>
 ### Truncation Indicator
-A Truncation Indicator is used to determine whether or not OSC Whispers will remove the Path Prefix of a message, before it is sent on to its Forwarding Addresses.  The Truncation Indicator is either a plus symbol (+), or a minus symbol (-).  A plus symbol will not truncate the path prefix before forwarding the message onto the Forwarding Addresses.  
+A Truncation Indicator is used to determine whether or not OSC Whispers will remove the Path Prefix of a message, before it is sent on to its Forwarding Addresses.  The Truncation Indicator is either a plus symbol (+), or a minus symbol (-).  
 <p>
+A plus symbol will not truncate the path prefix before forwarding the message onto the Forwarding Addresses.  
+<br>
 *Sending a message with the path* `/foo/bar` *to OSC Whispers while the loaded file contains the line:*
 <br>
 `/foo + 127.0.0.1:9000` 
