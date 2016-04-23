@@ -10,7 +10,7 @@
 
 ## Usage
 * [[OSC Listen Users Guide | OSC Listen]]
-* [[OSC SHout Users Guide | OSC Shout]]
+* [[OSC Shout Users Guide | OSC Shout]]
 * OSC Presets *Not yet implemented*
 * [[OSC Whispers | OSC Whispers]]
  
