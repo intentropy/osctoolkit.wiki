@@ -6,7 +6,7 @@
 * [[Required Dependencies|Dependencies]]
 
 ## Configuration
-* [[Configuring with osctools.conf|osctools.conf]]
+* [[Configuring with osctoolkit.conf|osctoolkit.conf]]
 
 ## Usage
 * [[OSC Listen Users Guide | OSC Listen]]
