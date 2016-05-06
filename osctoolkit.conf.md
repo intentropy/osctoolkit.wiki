@@ -1,5 +1,5 @@
-# osctools.conf
-The following is advice on how to configure OSC Tools by editing the osctools.conf file.
+# osctoolkit.conf
+The following is advice on how to configure OSC Tools by editing the osctoolkit.conf file.
 
 ## Property Prefixes
 A prefix attached to a property name dictates which program in the OSC Tools suite the property pertains to.  All programs under OSC Tools utilize the same configuration file. <br>
