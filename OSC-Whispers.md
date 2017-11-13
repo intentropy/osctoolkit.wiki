@@ -1,4 +1,4 @@
-#OSC Whispers
+# OSC Whispers
 OSC Whispers is an Open Sound Control message forwarding program.  OSC Whispers will redirect OSC messages as defined by a file passed in as an argument. 
 <p>
 `
