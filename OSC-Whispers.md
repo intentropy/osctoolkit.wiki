@@ -4,7 +4,7 @@
 OSC Whispers is an Open Sound Control message forwarding program.  OSC Whispers will redirect OSC messages as defined by a file passed in as an argument. 
 <p>
 
-<code>$ ./oscwhispers.py [FILENAME]</code>
+<code>$ ./oscwhispers.py -f [FILENAME] [FILENAME]</code>
 <p>
 <h2>OSC Whispers file syntax</h2>
 An OSC Whispers file is an ASCII text file.  The syntax for each line of an OSC Whispers file can be broken down into 3 sections, the Path Prefix, a Truncation Indicator, and the Forwarding Addresses.  
