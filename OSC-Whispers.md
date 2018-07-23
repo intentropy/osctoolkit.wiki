@@ -6,7 +6,8 @@ OSC Whispers is an Open Sound Control message forwarding program.  OSC Whispers 
 
 <code>$ ./oscwhispers.py -f [FILENAME] [FILENAME]</code>
 
-Extra documentation comming soon.
+See help page for extra documentaion.
+<br>
 <code>$ ./oscwhispers.py -h</code>
 
 <p>
@@ -43,16 +44,17 @@ will forward <i>/bar</i> as the OSC path to <i>localhost</i> on port <i>9000</i>
 <h3>Forwarding Addresses</h3>
 The Forwarding Addresses indicate the IP and Port of the devices that OSC Whispers will forward an OSC message to.   The IP and Port are separated by a semi-colon.
 <p>
+<i>127.0.0.1:9000</i> will forward a message to localhost on port 9000
+<p>
 
 <h3>Path Replacement</h3>
 If a Forwarding Address contains a path in the rules, then the path of the OSC message will be changed to this path before forwarding on to the address.  
 <p>
 For an example, if a rule in the OTW file is the following:
+<br>
 <code>/foo    -    127.0.0.1:9000/bar</code>
+<br>
 And a message with the path prefix /foo is sent to port 9000 in the loop back address or 127.0.0.1, then the received message will have the path /bar instead.  This will work regardless of the truncation indicator.  A truncation indicator will still be expected in the rule; however, this will only apply to the Forwarding Addresses in the rule that do not contain Path Replacement.
-
-<i>127.0.0.1:9000</i> will forward a message to localhost on port 9000
-<p>
 
 <h2>example.otw</h2>
 There is an example OSC Whispers file included called <a href="https://github.com/ShaneHutter/osctoolkit/blob/master/example.otw">example.otw</a>
