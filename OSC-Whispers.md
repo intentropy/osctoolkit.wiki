@@ -51,9 +51,9 @@ The Forwarding Addresses indicate the IP and Port of the devices that OSC Whispe
 If a Forwarding Address contains a path in the rules, then the path of the OSC message will be changed to this path before forwarding on to the address.  
 <p>
 For an example, if a rule in the OTW file is the following:
-<br>
+<p>
 <code>/foo    -    127.0.0.1:9000/bar</code>
-<br>
+<p>
 And a message with the path prefix /foo is sent to port 9000 in the loop back address or 127.0.0.1, then the received message will have the path /bar instead.  This will work regardless of the truncation indicator.  A truncation indicator will still be expected in the rule; however, this will only apply to the Forwarding Addresses in the rule that do not contain Path Replacement.
 
 <h2>example.otw</h2>
